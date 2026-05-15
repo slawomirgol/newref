@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Wrażliwe dane dostępowe / produkcyjne
+seohost_access_info.md
+.env
+.env.*
+*.pem
+*.key
+
+# Edytory / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logi i pliki tymczasowe
+*.log
+*.bak
+*.tmp
+
+# Uploady użytkowników (treści, nie kod)
+uploads/*
+!uploads/.gitkeep
+
+# Composer / Node (gdyby się pojawiły)
+vendor/
+node_modules/
